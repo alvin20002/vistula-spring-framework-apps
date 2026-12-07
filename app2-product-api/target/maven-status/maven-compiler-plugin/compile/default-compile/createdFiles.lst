@@ -1,0 +1,13 @@
+edu\vistula\product\support\exception\ProductNotFoundException.class
+edu\vistula\product\repository\ProductRepository.class
+edu\vistula\product\api\response\ProductResponse.class
+edu\vistula\product\ProductApiApplication.class
+edu\vistula\product\support\ProductExceptionHandler.class
+edu\vistula\product\support\ProductMapper.class
+edu\vistula\product\api\ProductController.class
+edu\vistula\product\api\request\UpdateProductRequest.class
+edu\vistula\product\api\request\ProductRequest.class
+edu\vistula\product\support\api\response\ErrorMessageResponse.class
+edu\vistula\product\domain\Product.class
+edu\vistula\product\support\ProductExceptionSupplier.class
+edu\vistula\product\service\ProductService.class

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin: 4rem auto; max-width: 700px; color: #123d40; }
+        img { width: 220px; max-width: 80%; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <h1>Hello, <span th:text="${name}">Vistula University</span>!</h1>
+    <p>This page is rendered with Thymeleaf.</p>
+    <img src="/vistula.jpg" alt="Vistula University logo">
+</body>
+</html>
