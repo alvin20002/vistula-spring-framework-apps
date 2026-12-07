@@ -1,49 +1,38 @@
-# First Two Spring Framework Apps
+# My Spring Framework Exercise 16 Project
 
-## Purpose
+## What this project does
 
-This project contains two small Spring applications for Exercise 16. The first demonstrates a web page and a plain-text response. The second demonstrates a REST API that stores products in an in-memory database.
+I made two small Spring Boot applications to practise the basics of Spring. They are separate projects, so I run one at a time.
 
-## Why the source code is visible
+### App 1: Greeting website
 
-The GitHub repository is private. You can see its code because you are signed in to the account that owns it. People who are not invited to the private repository cannot view its files. The source code is included so you can inspect how the apps work, run them, and explain their structure.
+The first app shows a simple web page with the Vistula logo. It also has a plain-text greeting endpoint. I made it to learn how a Spring MVC controller handles browser requests and how a Thymeleaf template displays a page.
 
-## Requirements
-
-- Java 17 or newer
-- Maven 3.6.3 or newer
-
-## App 1: Spring MVC greeting
-
-From the project folder, run:
+Run it from the project folder:
 
 ```powershell
 cd app1-greeting
 mvn spring-boot:run
 ```
 
-Open `http://localhost:8080/hello` for a plain-text response. Open `http://localhost:8080/greeting` for the Thymeleaf page with the Vistula logo.
+Open `http://localhost:8080/greeting` to see the page, or `http://localhost:8080/hello` for the text greeting. Stop the app with Ctrl+C before starting the other one.
 
-## App 2: Product REST API
+### App 2: Product REST API
 
-Stop the first app, then run:
+The second app is a REST API for products. It lets me create, view, update, and delete products. I made it to practise REST endpoints, Spring Data JPA, and storing data in an in-memory H2 database. Swagger UI lets me try the requests in a browser.
+
+Run it from the project folder:
 
 ```powershell
 cd app2-product-api
 mvn spring-boot:run
 ```
 
-The API provides create, read, update, and delete operations under `/api/v1/products`. Swagger UI is at `http://localhost:8080/swagger-ui/index.html`, and the OpenAPI description is at `http://localhost:8080/v3/api-docs`.
+Open `http://localhost:8080/swagger-ui/index.html` to test the API. The endpoints are under `/api/v1/products`. The H2 database is in memory, so its data is cleared when the app stops.
 
-The H2 console is at `http://localhost:8080/console`. Use JDBC URL `jdbc:h2:mem:testdb`, username `sa`, and a blank password. The database is in memory, so its data is cleared when the app stops.
+## Requirements
 
-### Example request
+- Java 17 or newer
+- Maven 3.6.3 or newer
 
-```http
-POST http://localhost:8080/api/v1/products
-Content-Type: application/json
-
-{"name":"Notebook"}
-```
-
-Use the returned `id` with `GET /api/v1/products/{id}`, `PUT /api/v1/products/{id}`, or `DELETE /api/v1/products/{id}`. `GET /api/v1/products` returns all products. A missing product ID returns a 404 response.
+The source folders are included here so I can read, run, and explain how each app works.
