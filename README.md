@@ -1,12 +1,12 @@
-# My Spring Framework Exercise 16 Project
+# First Two Spring Framework Apps
 
-## What this project does
+## Purpose
 
-I made two small Spring Boot applications to practise the basics of Spring. They are separate projects, so I run one at a time.
+This project contains two small Spring Boot apps for Exercise 16. I made them to practise handling web requests with Spring MVC and building a REST API with Spring Data JPA.
 
-### App 1: Greeting website
+## App 1: Greeting website
 
-The first app shows a simple web page with the Vistula logo. It also has a plain-text greeting endpoint. I made it to learn how a Spring MVC controller handles browser requests and how a Thymeleaf template displays a page.
+The first app shows a greeting page with the Vistula logo. It also has a plain-text greeting endpoint. This app demonstrates a Spring MVC controller and a Thymeleaf page.
 
 Run it from the project folder:
 
@@ -15,24 +15,36 @@ cd app1-greeting
 mvn spring-boot:run
 ```
 
-Open `http://localhost:8080/greeting` to see the page, or `http://localhost:8080/hello` for the text greeting. Stop the app with Ctrl+C before starting the other one.
+Open [http://localhost:8080/greeting](http://localhost:8080/greeting) to see the page. The plain-text endpoint is [http://localhost:8080/hello](http://localhost:8080/hello).
 
-### App 2: Product REST API
+## App 2: Product REST API
 
-The second app is a REST API for products. It lets me create, view, update, and delete products. I made it to practise REST endpoints, Spring Data JPA, and storing data in an in-memory H2 database. Swagger UI lets me try the requests in a browser.
+The second app lets me create, view, update, and delete products. It uses Spring Data JPA with an in-memory H2 database. I can try the requests in Swagger UI.
 
-Run it from the project folder:
+Run it after stopping App 1 with Ctrl+C:
 
 ```powershell
 cd app2-product-api
 mvn spring-boot:run
 ```
 
-Open `http://localhost:8080/swagger-ui/index.html` to test the API. The endpoints are under `/api/v1/products`. The H2 database is in memory, so its data is cleared when the app stops.
+Open [Swagger UI](http://localhost:8080/swagger-ui/index.html). The API endpoints are under `/api/v1/products`. The database is in memory, so its data is cleared when the app stops.
+
+## Screenshots showing the apps in action
+
+### App 1: Greeting page
+
+The page displays the greeting and Vistula logo.
+
+![Greeting page showing the Vistula logo](https://github.com/user-attachments/assets/26478d5d-f73c-461e-8844-1feb43e78ec6)
+
+### App 2: Creating a product
+
+This screenshot shows a successful POST request creating a Notebook product. The response includes the new product ID and name.
+
+![Swagger UI successfully creates a Notebook product](https://github.com/user-attachments/assets/248e8e20-c365-4381-bc4a-928b7b77f97a)
 
 ## Requirements
 
 - Java 17 or newer
 - Maven 3.6.3 or newer
-
-The source folders are included here so I can read, run, and explain how each app works.
